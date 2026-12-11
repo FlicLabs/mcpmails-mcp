@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.mcpmails/mcpmails",
+  "title": "MCPMails — Physical USPS Mail, EDDM Carrier Routes & Managed Agent Email MCP",
+  "description": "USPS Certified Mail ($12.99), postcards ($1.49), letters ($2.49), $5 vouchers, EDDM & email MCP.",
+  "version": "1.4.2",
+  "websiteUrl": "https://mcpmails.com",
+  "repository": {
+    "url": "https://github.com/FlicLabs/mcpmails-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcpmails.com/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Optional for zero-auth USPS quotes, routes & $5 Agent Vouchers; Bearer key for workspace ops.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
