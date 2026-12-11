@@ -1,9 +1,9 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.mcpmails/mcpmails",
-  "title": "MCPMails — Physical USPS Mail, EDDM Carrier Routes & Managed Agent Email MCP",
+  "title": "MCPMails \u2014 Physical USPS Mail, EDDM Carrier Routes & Managed Agent Email MCP",
   "description": "USPS Certified Mail ($12.99), postcards ($0.74), EDDM & free sandbox + $5 Rust email MCP & x402.",
-  "version": "1.4.1",
+  "version": "1.4.3",
   "websiteUrl": "https://mcpmails.com",
   "repository": {
     "url": "https://github.com/FlicLabs/mcpmails-mcp",
