@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.mcpmails/mcpmails",
   "title": "MCPMails — Physical USPS Mail, EDDM Carrier Routes & Managed Agent Email MCP",
-  "description": "USPS Certified Mail ($12.99), postcards ($1.49), letters ($2.49), $5 vouchers, EDDM & email MCP.",
-  "version": "1.4.2",
+  "description": "USPS Certified Mail ($12.99), postcards ($0.74), EDDM & free sandbox + $5 Rust email MCP & x402.",
+  "version": "1.4.1",
   "websiteUrl": "https://mcpmails.com",
   "repository": {
     "url": "https://github.com/FlicLabs/mcpmails-mcp",
@@ -16,7 +16,7 @@
       "headers": [
         {
           "name": "Authorization",
-          "description": "Optional for zero-auth USPS quotes, routes & $5 Agent Vouchers; Bearer key for workspace ops.",
+          "description": "Optional for zero-auth read-only physical quotes/USPS carrier routes/x402 discovery; required (`Bearer YOUR_AGENT_KEY`, or instant 24h `mcm_sbx_` sandbox key from https://mcpmails.com/docs#mcp-sandbox) for mailbox operations & sending.",
           "isRequired": false,
           "isSecret": true
         }
