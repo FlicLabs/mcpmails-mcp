@@ -1,0 +1,39 @@
+{
+  "name": "mcpmails",
+  "displayName": "MCPMails",
+  "version": "1.5.0",
+  "description": "Send real physical USPS mail (photo postcards, First-Class letters, Certified Mail + ERR, MICR checks, bulk CSV, EDDM drops) and manage bare-metal custom-domain email fleets over Streamable HTTP MCP with Stripe or HTTP x402 Base USDC.",
+  "author": {
+    "name": "MCPMails",
+    "email": "hello@mcpmails.com"
+  },
+  "publisher": "FlicLabs",
+  "homepage": "https://mcpmails.com/physical",
+  "repository": "https://github.com/FlicLabs/mcpmails-mcp",
+  "license": "MIT",
+  "logo": "assets/icon.png",
+  "category": "productivity",
+  "keywords": [
+    "mcp",
+    "physical-mail",
+    "usps",
+    "certified-mail",
+    "postcards",
+    "eddm",
+    "direct-mail",
+    "email",
+    "x402",
+    "usdc",
+    "stripe",
+    "agentic-commerce"
+  ],
+  "tags": [
+    "physical-mail",
+    "usps",
+    "email",
+    "x402",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./mcp.json"
+}

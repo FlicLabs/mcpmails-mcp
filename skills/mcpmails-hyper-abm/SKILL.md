@@ -7,6 +7,13 @@ description: >-
   transparently shows how an AI agent executed the entire mailpiece, print and mail 6x9 USPS postcards
   paid via Stripe or HTTP x402 Base USDC, monitor real-time QR scans via physical_list_qr_scans, and
   trigger timely plain-text email follow-ups the moment a prospect scans their card.
+license: MIT
+compatibility: Streamable HTTP MCP client (https://mcpmails.com/mcp) with scoped Bearer key
+metadata:
+  author: MCPMails
+  version: "1.5.0"
+  homepage: https://mcpmails.com/physical
+  repository: https://github.com/FlicLabs/mcpmails-mcp
 ---
 
 # MCPMails Hyper-Personalized Physical Mail + Tracked QR Attribution Skill
@@ -69,7 +76,7 @@ MCPMails immediately provisions:
 - *(Tip: Append `?preview=1` when inspecting your own page in QA so you never pollute real scan counts.)*
 
 ### Step 4 — Compose, Proof & Mail the 6×9 Scannable Postcard
-Call **`physical_create_postcard`** (`productId: "postcard_4x6"` at `$0.99` or `"postcard_6x9"` at `$1.17` depending on volume):
+Call **`physical_create_postcard`** (`productId: "postcard_4x6"` at `$1.99` / `$1.49` w/ watermark, or `"postcard_6x9"` at `$2.49` / `$1.87` w/ watermark; bulk volume discounts apply automatically via `physical_estimate_postage`):
 - **Front:** Full-bleed custom mailbox artwork generated in Step 2 + crisp headline addressing their real milestone.
 - **Back (left half, respecting USPS clear zones on right half):**
   - Short, human 3-line note naming the founder & verified trigger.

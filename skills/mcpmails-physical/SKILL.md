@@ -6,6 +6,13 @@ description: >-
   USPS Certified Mail + Electronic Return Receipt ($12.99), MICR checks, 5,000-recipient Bulk CSV campaigns,
   and USPS EDDM saturation drops ($0.260/pc postage) — settled via HTTP x402 Base Mainnet USDC, Stripe Checkout,
   or zero-signup $5 Agent Mail Vouchers (`physical_send_with_voucher`), with automated USPS email tracking.
+license: MIT
+compatibility: Streamable HTTP MCP client (https://mcpmails.com/mcp) or HTTPS REST/x402 access
+metadata:
+  author: MCPMails
+  version: "1.5.0"
+  homepage: https://mcpmails.com/physical
+  repository: https://github.com/FlicLabs/mcpmails-mcp
 ---
 
 # MCPMails Physical USPS Mail & Agentic Payment Router

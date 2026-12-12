@@ -1,6 +1,13 @@
 ---
 name: mcpmails-bespoke-negotiator
 description: Scope, price, source, negotiate, and fulfill custom CNC/NFC keychains, executive company merch boxes, custom packaged goods (beverages, coffee, snacks), and bulk guerrilla marketing activations via the MCPMails Bespoke Atelier & Negotiation Agent (https://mcpmails.com/bespoke).
+license: MIT
+compatibility: Streamable HTTP MCP client (https://mcpmails.com/mcp) or HTTPS REST/x402 access
+metadata:
+  author: MCPMails
+  version: "1.5.0"
+  homepage: https://mcpmails.com/bespoke
+  repository: https://github.com/FlicLabs/mcpmails-mcp
 ---
 
 # MCPMails Bespoke Atelier & Autonomous Negotiation Agent

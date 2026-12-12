@@ -1,0 +1,17 @@
+{
+  "name": "mcpmails",
+  "owner": {
+    "name": "FlicLabs",
+    "email": "hello@mcpmails.com"
+  },
+  "metadata": {
+    "description": "Official MCPMails Cursor plugin marketplace: real physical USPS mail, tracked QR direct-mail ABM, bespoke merch sourcing, and bare-metal custom-domain email over Streamable HTTP MCP."
+  },
+  "plugins": [
+    {
+      "name": "mcpmails",
+      "source": ".",
+      "description": "Send real physical USPS mail (photo postcards, First-Class letters, Certified Mail + ERR, MICR checks, bulk CSV, EDDM drops) and manage custom-domain email fleets over Streamable HTTP MCP."
+    }
+  ]
+}
