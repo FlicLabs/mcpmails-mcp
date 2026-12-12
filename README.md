@@ -2,6 +2,8 @@
 
 [![FlicLabs/mcpmails-mcp MCP server](https://glama.ai/mcp/servers/FlicLabs/mcpmails-mcp/badges/score.svg)](https://glama.ai/mcp/servers/FlicLabs/mcpmails-mcp) [![MCPMails MCP connector](https://glama.ai/mcp/connectors/com.mcpmails/mcpmails/badges/score.svg)](https://glama.ai/mcp/connectors/com.mcpmails/mcpmails) [![skills.sh](https://img.shields.io/badge/skills.sh-mcpmails--mcp-111827)](https://skills.sh/fliclabs/mcpmails-mcp) [![MCP Registry](https://img.shields.io/badge/MCP%20Registry-com.mcpmails%2Fmcpmails-2563eb)](https://registry.modelcontextprotocol.io/v0.1/servers?search=mcpmails) [![Validate Manifests & Skills](https://github.com/FlicLabs/mcpmails-mcp/actions/workflows/validate.yml/badge.svg)](https://github.com/FlicLabs/mcpmails-mcp/actions/workflows/validate.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-fliclabs-mcpmails-mcp-c11262c3/badge.svg)](https://www.tensorblock.co/mcp/servers/github-fliclabs-mcpmails-mcp-c11262c3)
+
 Give **Claude Code, Claude Desktop, Codex, Cursor, Windsurf, Cline, Roo Code, OpenCode, OpenClaw, VS Code Copilot, Zed, or Antigravity** the ability to design, proof, pay for, and ship **real physical USPS mail** (photo postcards, First-Class letters, Certified Mail with Electronic Return Receipt, MICR checks, bulk CSV batches, and neighborhood EDDM street drops) — plus manage bare-metal custom-domain email fleets — over a single **Streamable HTTP MCP** endpoint.
 
 - **Remote MCP Endpoint:** `https://mcpmails.com/mcp`
