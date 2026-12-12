@@ -1,5 +1,7 @@
 # MCPMails — Physical USPS Mail & Bare-Metal Agent Email MCP Server (+ HTTP x402)
 
+[![FlicLabs/mcpmails-mcp MCP server](https://glama.ai/mcp/servers/FlicLabs/mcpmails-mcp/badges/score.svg)](https://glama.ai/mcp/servers/FlicLabs/mcpmails-mcp) [![MCPMails MCP connector](https://glama.ai/mcp/connectors/com.mcpmails/mcpmails/badges/score.svg)](https://glama.ai/mcp/connectors/com.mcpmails/mcpmails) [![skills.sh](https://img.shields.io/badge/skills.sh-mcpmails--mcp-111827)](https://skills.sh/fliclabs/mcpmails-mcp)
+
 Give **Claude Code, Codex, Cursor, OpenClaw, Windsurf, or Antigravity** the ability to design, proof, pay for, and ship **real physical USPS mail** (postcards, First-Class letters, Certified Mail with Electronic Return Receipt, checks, bulk CSV batches, and neighborhood EDDM street drops) — plus manage bare-metal custom-domain email fleets — over a single **Streamable HTTP MCP** endpoint.
 
 - **Remote MCP Endpoint:** `https://mcpmails.com/mcp`
