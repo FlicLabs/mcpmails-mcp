@@ -70,6 +70,12 @@ jobs:
           assert not extra_ap, f"Unexpected keys in plugin.json: {extra_ap}"
           assert ap["$schema"] == "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json"
 
+          # Validate Open Agent Plugins 1.0.0 mcp.json schema
+          am = loaded["mcp.json"]
+          assert am.get("$schema") == "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json"
+          assert am["mcpServers"]["mcpmails"]["type"] == "streamable-http"
+          assert am["mcpServers"]["mcpmails"]["url"] == "https://mcpmails.com/mcp"
+
           # Validate Cursor plugin manifest (additionalProperties: false)
           cp = loaded[".cursor-plugin/plugin.json"]
           assert set(cp["author"].keys()) <= {"name", "email"}
