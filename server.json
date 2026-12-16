@@ -1,16 +1,23 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.mcpmails/mcpmails",
-  "title": "MCPMails — Physical USPS Mail, EDDM Carrier Routes & Managed Agent Email MCP",
-  "description": "USPS postcards ($1.49+), Certified Mail ($12.99), EDDM & bare-metal email MCP via Stripe or x402.",
-  "version": "1.4.3",
+  "title": "MCPMails — Zero-Auth USPS Physical Mail, Handwritten Letters & Email MCP",
+  "description": "Zero-auth USPS letters, Certified Mail, handwritten notes ($5.99), postcards & email MCP + x402.",
+  "version": "1.4.8",
   "websiteUrl": "https://mcpmails.com",
   "icons": [
     {
-      "src": "https://raw.githubusercontent.com/FlicLabs/mcpmails-mcp/main/assets/icon.png",
+      "src": "https://mcpmails.com/logo-mark.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    },
+    {
+      "src": "https://mcpmails.com/share/home.png",
       "mimeType": "image/png",
       "sizes": [
-        "512x512"
+        "1200x630"
       ]
     }
   ],
@@ -25,11 +32,15 @@
       "headers": [
         {
           "name": "Authorization",
-          "description": "Optional for zero-auth read-only physical quotes, USPS carrier routes, and $5 Agent Vouchers; required (`Bearer YOUR_AGENT_KEY`, or instant 24h `mcm_sbx_` sandbox key from https://mcpmails.com/docs#mcp-sandbox) for workspace operations & sending.",
+          "description": "Not required for physical USPS mail (letters, Certified, handwritten, postcards, EDDM — returns 1-click Stripe Checkout & x402 USDC). Required (`Bearer YOUR_AGENT_KEY`) only for managed email mailboxes.",
           "isRequired": false,
           "isSecret": true
         }
       ]
+    },
+    {
+      "type": "streamable-http",
+      "url": "https://mcpmails.com/mcp/physical"
     }
   ]
 }
