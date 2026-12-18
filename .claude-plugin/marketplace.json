@@ -7,15 +7,15 @@
     "url": "https://mcpmails.com"
   },
   "metadata": {
-    "description": "Official MCPMails Claude Code plugin marketplace: real physical USPS mail, tracked QR direct-mail ABM, bespoke merch sourcing, and bare-metal custom-domain email over Streamable HTTP MCP.",
-    "version": "1.5.0"
+    "description": "Get free USPS quotes and proofs, pay to send mail, or manage email with an agent key.",
+    "version": "1.6.0"
   },
   "plugins": [
     {
       "name": "mcpmails",
       "source": "./",
-      "description": "Send real physical USPS mail (photo postcards, First-Class letters, Certified Mail + ERR, MICR checks, bulk CSV, EDDM drops) and manage bare-metal custom-domain email fleets over Streamable HTTP MCP with Stripe or HTTP x402 Base USDC.",
-      "version": "1.5.0",
+      "description": "Get free USPS quotes and proofs, pay to send mail, or manage email with an agent key.",
+      "version": "1.6.0",
       "author": {
         "name": "MCPMails",
         "email": "hello@mcpmails.com",
@@ -34,7 +34,6 @@
         "eddm",
         "direct-mail",
         "email",
-        "x402",
         "usdc",
         "stripe",
         "agentic-commerce"

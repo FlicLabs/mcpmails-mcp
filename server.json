@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.mcpmails/mcpmails",
   "title": "MCPMails — Zero-Auth USPS Physical Mail, Handwritten Letters & Email MCP",
-  "description": "Zero-auth USPS letters, Certified Mail, handwritten notes ($5.99), postcards & email MCP + x402.",
-  "version": "1.4.8",
+  "description": "Get free USPS quotes and proofs, pay to send mail, or manage email with an agent key.",
+  "version": "1.5.0",
   "websiteUrl": "https://mcpmails.com",
   "icons": [
     {
@@ -32,15 +32,11 @@
       "headers": [
         {
           "name": "Authorization",
-          "description": "Not required for physical USPS mail (letters, Certified, handwritten, postcards, EDDM — returns 1-click Stripe Checkout & x402 USDC). Required (`Bearer YOUR_AGENT_KEY`) only for managed email mailboxes.",
+          "description": "Guests can get free quotes and proofs. Use a bearer agent key for managed email. Keep the key private.",
           "isRequired": false,
           "isSecret": true
         }
       ]
-    },
-    {
-      "type": "streamable-http",
-      "url": "https://mcpmails.com/mcp/physical"
     }
   ]
 }
